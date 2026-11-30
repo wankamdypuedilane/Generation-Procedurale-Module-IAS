@@ -1,0 +1,99 @@
+debut_sol_1/2/3
+continu_sol_1/2/3
+fin_sol_1/2/3
+passage_sol_1/2/3_1/2/3
+colonne_sol_1
+
+
+0;debut_sol_1 :
+	continu_sol_1
+	fin_sol_1
+	passage_sol_1_2
+	passage_sol_1_3
+
+1;continu_sol_1 :
+	continu_sol_1
+	fin_sol_1
+	passage_sol_1_2
+	passage_sol_1_3
+
+2;fin_sol_1 :
+	vide
+	debut_sol_1
+	debut_sol_2
+	debut_sol_3
+	colonne_sol_1
+
+3;passage_sol_1_2 :
+	continu_sol_2
+	fin_sol_2
+
+4;continu_sol_2 :
+	continu_sol_2
+	passage_sol_2_1
+	fin_sol_2
+	passage_sol_2_3
+
+5;passage_sol_2_1 :
+	continu_sol_1
+	fin_sol_1
+
+6;passage_sol_1_3 :
+	continu_sol_3
+	fin_sol_3
+
+7;continu_sol_3 :
+	continu_sol_3
+	passage_sol_3_1
+	fin_sol_3
+	passage_sol_3_2
+
+8;passage_sol_3_1 :
+	continu_sol_1
+	fin_sol_1
+
+9;passage_sol_2_3 :
+	continu_sol_3
+	fin_sol_3
+
+10;passage_sol_3_2 :
+	continu_sol_2
+	passage_sol_2_1
+	fin_sol_2
+	passage_sol_2_3
+
+11;debut_sol_2 :
+	continu_sol_2
+	passage_sol_2_1
+	fin_sol_2
+	passage_sol_2_3
+
+12;fin_sol_2 :
+	vide
+	debut_sol_1
+	debut_sol_2
+	debut_sol_3
+	colonne_sol_1
+
+13;debut_sol_3 :
+	continu_sol_3
+	passage_sol_3_1
+	fin_sol_3
+	passage_sol_3_2
+
+14;fin_sol_3 :
+	vide
+	debut_sol_1
+	debut_sol_2
+	debut_sol_3
+	colonne_sol_1
+
+15;colonne_sol_1 :
+	vide
+
+16;vide :
+	vide
+	debut_sol_1
+	debut_sol_2
+	debut_sol_3
+	colonne_sol_1

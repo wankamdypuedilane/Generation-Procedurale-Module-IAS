@@ -1,0 +1,571 @@
+fileFormatVersion: 2
+guid: 9203dac74968dc74786f507edba884f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5282213556954003656
+    second: colonnes_en_terre_2_0
+  - first:
+      213: 8041744398295291377
+    second: colonnes_en_terre_2_1
+  - first:
+      213: -4427582091741219450
+    second: colonnes_en_terre_2_2
+  - first:
+      213: -3833387339729249040
+    second: colonnes_en_terre_2_3
+  - first:
+      213: 7992133175552912052
+    second: colonnes_en_terre_2_4
+  - first:
+      213: 1308031104087072208
+    second: colonnes_en_terre_2_5
+  - first:
+      213: 8271633457838828139
+    second: colonnes_en_terre_2_6
+  - first:
+      213: -3715756403983399192
+    second: colonnes_en_terre_2_7
+  - first:
+      213: -405714681492617543
+    second: colonnes_en_terre_2_8
+  - first:
+      213: -6825382291911756786
+    second: colonnes_en_terre_2_9
+  - first:
+      213: -315402173962041797
+    second: colonnes_en_terre_2_10
+  - first:
+      213: 4538083858675448004
+    second: colonnes_en_terre_2_11
+  - first:
+      213: 6075516468000385248
+    second: colonnes_en_terre_2_12
+  - first:
+      213: -5317606771064023886
+    second: colonnes_en_terre_2_13
+  - first:
+      213: 4858798695262318493
+    second: colonnes_en_terre_2_14
+  - first:
+      213: 5579025767338088563
+    second: colonnes_en_terre_2_15
+  - first:
+      213: -416229423961373516
+    second: colonnes_en_terre_2_16
+  - first:
+      213: 8654318059740076309
+    second: colonnes_en_terre_2_17
+  - first:
+      213: -8657109605338211505
+    second: colonnes_en_terre_2_18
+  - first:
+      213: 6515517068570105190
+    second: colonnes_en_terre_2_19
+  - first:
+      213: 3394979113605276989
+    second: colonnes_en_terre_2_20
+  - first:
+      213: 1066573539060341216
+    second: colonnes_en_terre_2_21
+  - first:
+      213: 8749869079052039714
+    second: colonnes_en_terre_2_22
+  - first:
+      213: -5053685966915127714
+    second: colonnes_en_terre_2_23
+  - first:
+      213: 7148894145368654857
+    second: colonnes_en_terre_2_24
+  - first:
+      213: -3797852183778950511
+    second: colonnes_en_terre_2_25
+  - first:
+      213: -179889454272675706
+    second: colonnes_en_terre_2_26
+  - first:
+      213: -9118035277362782342
+    second: colonnes_en_terre_2_27
+  - first:
+      213: 6104860199774289798
+    second: colonnes_en_terre_2_28
+  - first:
+      213: 9012343660200580331
+    second: colonnes_en_terre_2_29
+  - first:
+      213: -1200454508813057800
+    second: colonnes_en_terre_2_30
+  - first:
+      213: -4461318321922163808
+    second: colonnes_en_terre_2_31
+  - first:
+      213: -930793973948265258
+    second: colonnes_en_terre_2_32
+  - first:
+      213: 1619216000080281454
+    second: colonnes_en_terre_2_33
+  - first:
+      213: -1374611096341753940
+    second: colonnes_en_terre_2_34
+  - first:
+      213: 6386751785069111414
+    second: colonnes_en_terre_2_35
+  - first:
+      213: -4021758383308882271
+    second: colonnes_en_terre_2_36
+  - first:
+      213: 4209298728641173027
+    second: colonnes_en_terre_2_37
+  - first:
+      213: -7979491520182815669
+    second: colonnes_en_terre_2_38
+  - first:
+      213: 7685168808383164056
+    second: colonnes_en_terre_2_39
+  - first:
+      213: 3009469834420802023
+    second: colonnes_en_terre_2_40
+  - first:
+      213: 7944661085664465740
+    second: colonnes_en_terre_2_41
+  - first:
+      213: 5784202029008217449
+    second: colonnes_en_terre_2_42
+  - first:
+      213: 3788599732683645068
+    second: colonnes_en_terre_2_43
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c8fef16e313e4940800000000000000
+      internalID: 5282213556954003656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f5d0ea5ce30a9f60800000000000000
+      internalID: 8041744398295291377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68532efbb811e82c0800000000000000
+      internalID: -4427582091741219450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc55f056821dcac0800000000000000
+      internalID: -3833387339729249040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba227e67c2c9ee60800000000000000
+      internalID: 7992133175552912052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd9542eb5f072210800000000000000
+      internalID: 1308031104087072208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6a28be0ecebac270800000000000000
+      internalID: 8271633457838828139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e6cfaccc3bfe6cc0800000000000000
+      internalID: -3715756403983399192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6c87195ac9e5af0800000000000000
+      internalID: -405714681492617543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e04bb5ac7fe5741a0800000000000000
+      internalID: -6825382291911756786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b364b93d4677f9bf0800000000000000
+      internalID: -315402173962041797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c8b845c9338afe30800000000000000
+      internalID: 4538083858675448004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e8e236c902905450800000000000000
+      internalID: 6075516468000385248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b4548bc0d01436b0800000000000000
+      internalID: -5317606771064023886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9fed3a9babed6340800000000000000
+      internalID: 4858798695262318493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: colonnes_en_terre_2_15
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 16
+        width: 32
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37810fe506eac6d40800000000000000
+      internalID: 5579025767338088563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
