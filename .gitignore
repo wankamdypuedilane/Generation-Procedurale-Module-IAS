@@ -1,0 +1,29 @@
+# Dossiers générés automatiquement par Unity : ils se recréent à l'ouverture du projet
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Fichiers générés par les éditeurs de code (Visual Studio, Rider...)
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Fichiers système
+.DS_Store
+Thumbs.db
