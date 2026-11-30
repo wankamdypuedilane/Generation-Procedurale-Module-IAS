@@ -1,0 +1,27 @@
+<set>
+  <tiles>
+<tile name="test/Terrain (16x16)_23" symmetry="X" weight="1.0"/>
+<tile name="test/Terrain (16x16)_6" symmetry="X" weight="1.0"/>
+<tile name="test/Terrain (16x16)_7" symmetry="X" weight="1.0"/>
+<tile name="test/Terrain (16x16)_24" symmetry="X" weight="1.0"/>
+<tile name="test/Terrain (16x16)_22" symmetry="X" weight="1.0"/>
+<tile name="test/Terrain (16x16)_5" symmetry="X" weight="1.0"/>
+	</tiles>
+<neighbors>  <neighbor left="test/Terrain (16x16)_23 0" right="test/Terrain (16x16)_23 0"/>
+  <neighbor left="test/Terrain (16x16)_23 1" right="test/Terrain (16x16)_23 1"/>
+  <neighbor left="test/Terrain (16x16)_23 0" right="test/Terrain (16x16)_24 0"/>
+  <neighbor left="test/Terrain (16x16)_24 1" right="test/Terrain (16x16)_24 1"/>
+  <neighbor left="test/Terrain (16x16)_22 0" right="test/Terrain (16x16)_23 0"/>
+  <neighbor left="test/Terrain (16x16)_22 1" right="test/Terrain (16x16)_22 1"/>
+  <neighbor left="test/Terrain (16x16)_23 1" right="test/Terrain (16x16)_6 1"/>
+  <neighbor left="test/Terrain (16x16)_24 1" right="test/Terrain (16x16)_7 1"/>
+  <neighbor left="test/Terrain (16x16)_22 1" right="test/Terrain (16x16)_5 1"/>
+  <neighbor left="test/Terrain (16x16)_6 0" right="test/Terrain (16x16)_6 0"/>
+  <neighbor left="test/Terrain (16x16)_6 0" right="test/Terrain (16x16)_7 0"/>
+  <neighbor left="test/Terrain (16x16)_5 0" right="test/Terrain (16x16)_6 0"/>
+  <neighbor left="test/Terrain (16x16)_6 0" right="test/Terrain (16x16)_23 0"/>
+  <neighbor left="test/Terrain (16x16)_23 1" right="test/Terrain (16x16)_22 1"/>
+  <neighbor left="test/Terrain (16x16)_23 0" right="test/Terrain (16x16)_6 0"/>
+  <neighbor left="test/Terrain (16x16)_23 1" right="test/Terrain (16x16)_24 1"/>
+	</neighbors>
+</set>
