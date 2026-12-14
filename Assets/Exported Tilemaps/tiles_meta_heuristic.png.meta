@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 480dbb75d8e7e184587ad41ce4ecc780
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1079217997806609621
+    second: tiles_meta_heuristic_0
+  - first:
+      213: -1627201895342053663
+    second: tiles_meta_heuristic_1
+  - first:
+      213: 5018159963760126348
+    second: tiles_meta_heuristic_2
+  - first:
+      213: 7129355982892863110
+    second: tiles_meta_heuristic_3
+  - first:
+      213: -4992456378378729903
+    second: tiles_meta_heuristic_4
+  - first:
+      213: -8951210530892345497
+    second: tiles_meta_heuristic_5
+  - first:
+      213: 5327554356928721015
+    second: tiles_meta_heuristic_6
+  - first:
+      213: -111644480195464729
+    second: tiles_meta_heuristic_7
+  - first:
+      213: 8537641395063766225
+    second: tiles_meta_heuristic_8
+  - first:
+      213: -8858726513993987322
+    second: tiles_meta_heuristic_9
+  - first:
+      213: 2650188119404177482
+    second: tiles_meta_heuristic_10
+  - first:
+      213: 5293988948722794425
+    second: tiles_meta_heuristic_11
+  - first:
+      213: 6200756408645459343
+    second: tiles_meta_heuristic_12
+  - first:
+      213: -7391793506229596647
+    second: tiles_meta_heuristic_13
+  - first:
+      213: -7104737816910066613
+    second: tiles_meta_heuristic_14
+  - first:
+      213: -7681014424749433992
+    second: tiles_meta_heuristic_15
+  - first:
+      213: -7745155155115071536
+    second: tiles_meta_heuristic_16
+  - first:
+      213: -7936956220157045236
+    second: tiles_meta_heuristic_17
+  - first:
+      213: 384076938523685253
+    second: tiles_meta_heuristic_18
+  - first:
+      213: -3617464588716256098
+    second: tiles_meta_heuristic_19
+  - first:
+      213: -7998039192881851145
+    second: tiles_meta_heuristic_20
+  - first:
+      213: 5136953055325127268
+    second: tiles_meta_heuristic_21
+  - first:
+      213: 9006686442904427483
+    second: tiles_meta_heuristic_22
+  - first:
+      213: -8224486641429609359
+    second: tiles_meta_heuristic_23
+  - first:
+      213: -1065767751699606052
+    second: tiles_meta_heuristic_24
+  - first:
+      213: -5957470369318450602
+    second: tiles_meta_heuristic_25
+  - first:
+      213: 4802436470640551678
+    second: tiles_meta_heuristic_26
+  - first:
+      213: 3533348000780817254
+    second: tiles_meta_heuristic_27
+  - first:
+      213: -6351179337404259307
+    second: tiles_meta_heuristic_28
+  - first:
+      213: -4450979794764979311
+    second: tiles_meta_heuristic_29
+  - first:
+      213: 7067589378745113726
+    second: tiles_meta_heuristic_30
+  - first:
+      213: -4472968086541716933
+    second: tiles_meta_heuristic_31
+  - first:
+      213: 2136829879590915412
+    second: tiles_meta_heuristic_32
+  - first:
+      213: -5164808762047071668
+    second: tiles_meta_heuristic_33
+  - first:
+      213: -3555986403599725238
+    second: tiles_meta_heuristic_34
+  - first:
+      213: -1409174764265175831
+    second: tiles_meta_heuristic_35
+  - first:
+      213: -6868178229708686155
+    second: tiles_meta_heuristic_36
+  - first:
+      213: 8355233388473567205
+    second: tiles_meta_heuristic_37
+  - first:
+      213: 3301326547017844384
+    second: tiles_meta_heuristic_38
+  - first:
+      213: 6309851559801319799
+    second: tiles_meta_heuristic_39
+  - first:
+      213: 1659660697238041384
+    second: tiles_meta_heuristic_40
+  - first:
+      213: 3986378890921274843
+    second: tiles_meta_heuristic_41
+  - first:
+      213: -5227598019973262110
+    second: tiles_meta_heuristic_42
+  - first:
+      213: 2974239128549340435
+    second: tiles_meta_heuristic_43
+  - first:
+      213: -6124238533110139031
+    second: tiles_meta_heuristic_44
+  - first:
+      213: 1493449026264213401
+    second: tiles_meta_heuristic_45
+  - first:
+      213: -1624803434864385131
+    second: tiles_meta_heuristic_46
+  - first:
+      213: 652816256892694011
+    second: tiles_meta_heuristic_47
+  - first:
+      213: -7334887686691454893
+    second: tiles_meta_heuristic_48
+  - first:
+      213: 4816887501710798038
+    second: tiles_meta_heuristic_49
+  - first:
+      213: 5737029621284291023
+    second: tiles_meta_heuristic_50
+  - first:
+      213: -2361780858069141713
+    second: tiles_meta_heuristic_51
+  - first:
+      213: 1805501328331845805
+    second: tiles_meta_heuristic_52
+  - first:
+      213: 2650457107561706205
+    second: tiles_meta_heuristic_53
+  - first:
+      213: 6760685497380569226
+    second: tiles_meta_heuristic_54
+  - first:
+      213: -8131161814918731972
+    second: tiles_meta_heuristic_55
+  - first:
+      213: -3332927907767467993
+    second: tiles_meta_heuristic_56
+  - first:
+      213: -1198505143302159210
+    second: tiles_meta_heuristic_57
+  - first:
+      213: 6060993044819797507
+    second: tiles_meta_heuristic_58
+  - first:
+      213: 4245858552042905121
+    second: tiles_meta_heuristic_59
+  - first:
+      213: -5655096332105225542
+    second: tiles_meta_heuristic_60
+  - first:
+      213: 3312305442257426034
+    second: tiles_meta_heuristic_61
+  - first:
+      213: -9139682031002946564
+    second: tiles_meta_heuristic_62
+  - first:
+      213: -6609580562798372240
+    second: tiles_meta_heuristic_63
+  - first:
+      213: -3010355813279318198
+    second: tiles_meta_heuristic_64
+  - first:
+      213: 9161226164862435879
+    second: tiles_meta_heuristic_65
+  - first:
+      213: -623577985750699668
+    second: tiles_meta_heuristic_66
+  - first:
+      213: 369985121533338835
+    second: tiles_meta_heuristic_67
+  - first:
+      213: 6390405106217023281
+    second: tiles_meta_heuristic_68
+  - first:
+      213: -67493861779503821
+    second: tiles_meta_heuristic_69
+  - first:
+      213: 8900279666395449457
+    second: tiles_meta_heuristic_70
+  - first:
+      213: -5107568416190658142
+    second: tiles_meta_heuristic_71
+  - first:
+      213: 8293575693442270416
+    second: tiles_meta_heuristic_72
+  - first:
+      213: 489294462416721298
+    second: tiles_meta_heuristic_73
+  - first:
+      213: -5171277677295027639
+    second: tiles_meta_heuristic_74
+  - first:
+      213: 8121543402711126672
+    second: tiles_meta_heuristic_75
+  - first:
+      213: -8479174610204689065
+    second: tiles_meta_heuristic_76
+  - first:
+      213: 6485287505590159894
+    second: tiles_meta_heuristic_77
+  - first:
+      213: -7754545773016094611
+    second: tiles_meta_heuristic_78
+  - first:
+      213: 6172445531044412131
+    second: tiles_meta_heuristic_79
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d4a8721d072afe00800000000000000
+      internalID: 1079217997806609621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e66b4a5f740b69e0800000000000000
+      internalID: -1627201895342053663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89620256e514a540800000000000000
+      internalID: 5018159963760126348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 112
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e82a55e7f80f260800000000000000
+      internalID: 7129355982892863110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 112
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1564a12006b37bab0800000000000000
+      internalID: -4992456378378729903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f0d6c9279e6c380800000000000000
+      internalID: -8951210530892345497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 770325606764fe940800000000000000
+      internalID: 5327554356928721015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_7
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1f0d0dfeb537ef0800000000000000
+      internalID: -111644480195464729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc327c4d9bcb7670800000000000000
+      internalID: 8537641395063766225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_9
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60bcd0bcb2b7f0580800000000000000
+      internalID: -8858726513993987322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48eb05ad0c57c420800000000000000
+      internalID: 2650188119404177482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_11
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf377d66e6087940800000000000000
+      internalID: 5293988948722794425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d1a04c9138d0650800000000000000
+      internalID: 6200756408645459343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_meta_heuristic_13
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91e452038f21b6990800000000000000
+      internalID: -7391793506229596647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

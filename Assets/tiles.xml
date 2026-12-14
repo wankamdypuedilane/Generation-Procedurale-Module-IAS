@@ -1,0 +1,64 @@
+<set>
+  <tiles>
+<tile name="Assets/Ressources/Resources/meta_heur/left_side_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/right_side_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/top_left_corner_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/void" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/top_right_corner_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/inside_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/top_flat_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/up_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/down_grass" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/left_side_floating_platform" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/right_side_floating_platform" symmetry="X" weight="1.0"/>
+<tile name="Assets/Ressources/Resources/meta_heur/flat_floating_platform" symmetry="X" weight="1.0"/>
+	</tiles>
+<neighbors>  <neighbor left="Assets/Ressources/Resources/meta_heur/right_side_grass 0" right="Assets/Ressources/Resources/meta_heur/void 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/right_side_grass 1" right="Assets/Ressources/Resources/meta_heur/right_side_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/void 0" right="Assets/Ressources/Resources/meta_heur/left_side_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/void 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_grass 1" right="Assets/Ressources/Resources/meta_heur/left_side_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/right_side_grass 0" right="Assets/Ressources/Resources/meta_heur/left_side_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/right_side_grass 1" right="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_grass 1" right="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_grass 0" right="Assets/Ressources/Resources/meta_heur/inside_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 0" right="Assets/Ressources/Resources/meta_heur/inside_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 1" right="Assets/Ressources/Resources/meta_heur/inside_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 0" right="Assets/Ressources/Resources/meta_heur/right_side_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 1" right="Assets/Ressources/Resources/meta_heur/up_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 1" right="Assets/Ressources/Resources/meta_heur/down_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 0" right="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 1" right="Assets/Ressources/Resources/meta_heur/left_side_floating_platform 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 1" right="Assets/Ressources/Resources/meta_heur/right_side_floating_platform 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 1" right="Assets/Ressources/Resources/meta_heur/top_flat_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_flat_grass 0" right="Assets/Ressources/Resources/meta_heur/up_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/up_grass 0" right="Assets/Ressources/Resources/meta_heur/inside_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/up_grass 1" right="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/inside_grass 0" right="Assets/Ressources/Resources/meta_heur/down_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/down_grass 0" right="Assets/Ressources/Resources/meta_heur/top_flat_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/down_grass 1" right="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_floating_platform 0" right="Assets/Ressources/Resources/meta_heur/right_side_floating_platform 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 0" right="Assets/Ressources/Resources/meta_heur/void 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/void 0" right="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 0" right="Assets/Ressources/Resources/meta_heur/top_flat_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_flat_grass 0" right="Assets/Ressources/Resources/meta_heur/top_flat_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_flat_grass 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_flat_grass 0" right="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_flat_grass 1" right="Assets/Ressources/Resources/meta_heur/left_side_floating_platform 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_flat_grass 1" right="Assets/Ressources/Resources/meta_heur/right_side_floating_platform 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/void 0" right="Assets/Ressources/Resources/meta_heur/void 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/void 0" right="Assets/Ressources/Resources/meta_heur/left_side_floating_platform 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_floating_platform 0" right="Assets/Ressources/Resources/meta_heur/flat_floating_platform 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_floating_platform 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/flat_floating_platform 0" right="Assets/Ressources/Resources/meta_heur/right_side_floating_platform 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/flat_floating_platform 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/right_side_floating_platform 0" right="Assets/Ressources/Resources/meta_heur/void 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/right_side_floating_platform 1" right="Assets/Ressources/Resources/meta_heur/void 1"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/top_left_corner_grass 0" right="Assets/Ressources/Resources/meta_heur/up_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/up_grass 0" right="Assets/Ressources/Resources/meta_heur/right_side_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/left_side_grass 0" right="Assets/Ressources/Resources/meta_heur/down_grass 0"/>
+  <neighbor left="Assets/Ressources/Resources/meta_heur/down_grass 0" right="Assets/Ressources/Resources/meta_heur/top_right_corner_grass 0"/>
+	</neighbors>
+</set>
